@@ -1,5 +1,8 @@
 ﻿# DFDV2 → MSFS 2024 导航数据工具 · 使用教程
 
+> [!WARNING]
+> XBOX版未经测试，可能会导致不可预期的错误，导致游戏文件损坏，目前请勿安装使用！
+
 > 适用：Microsoft Flight Simulator 2024（Steam / 独立版 / MS Store 版）
 > 全程双击 `.cmd`，不需要编程基础。
 
@@ -335,3 +338,4 @@ DFDV2MSFS2024\
 ├─ 更新中国机场覆盖.cmd       生成覆盖包（不安装）
 └─ 使用教程.md               本文
 ```
+> ZBSN_1302 & Mervin66.

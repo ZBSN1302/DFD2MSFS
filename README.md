@@ -1,7 +1,7 @@
 ﻿# DFDV2 → MSFS 2024 导航数据工具 · 使用教程
 
 > [!WARNING]
-> XBOX版未经测试，可能会导致不可预期的错误，导致游戏文件损坏，目前请勿安装使用！
+> XBOX版未经测试，可能依旧存在bug!
 
 > 适用：Microsoft Flight Simulator 2024（Steam / 独立版 / MS Store 版）
 > 全程双击 `.cmd`，不需要编程基础。

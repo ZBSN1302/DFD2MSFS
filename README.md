@@ -1,10 +1,11 @@
-﻿# DFDV2 → MSFS 2024 导航数据工具 · 使用教程
+﻿# DFDV2 → MSFS 2024 导航数据工具
+ 
+<img width="1086" height="1448" alt="file_00000000540c81f58e595a383a435582" src="https://github.com/user-attachments/assets/10232449-5e52-44b3-9743-03a0e82f25c2" />
 
 > [!WARNING]
 > XBOX版未经测试，可能依旧存在bug!
 
-> 适用：Microsoft Flight Simulator 2024（Steam / 独立版 / MS Store 版）
-> 全程双击 `.cmd`，不需要编程基础。
+> 适用：Microsoft Flight Simulator 2024（Steam / MS Store 版）
 
 ---
 
@@ -14,7 +15,8 @@
 
 - 机场、跑道、ILS
 - SID / STAR / 进近程序（含 IAF / IF / FAF / MAP）
-- 导航台（VOR / NDB）、航路点、航路
+- 导航台（VOR / NDB）、航路点、航路<img 
+
 - RNP AR 程序会带 `rnpAr` 标记（模拟器类型仍显示 RNAV）
 
 附带两个辅助工具：

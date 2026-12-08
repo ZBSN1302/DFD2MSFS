@@ -1,6 +1,6 @@
 ﻿# DFDV2 → MSFS 2024 导航数据工具
 
- ![Static Badge](https://img.shields.io/badge/build-V2.2.2-1?style=for-the-badge&label=release&link=https%3A%2F%2Fgithub.com%2FZBSN1302%2FDFD2MSFS%2Freleases)
+![GitHub Release](https://img.shields.io/github/v/release/ZBSN1302/DFD2MSFS?display_name=release&style=for-the-badge&link=https%3A%2F%2Fgithub.com%2FZBSN1302%2FDFD2MSFS%2Freleases)
 
 <img width="1086" height="1448" alt="file_00000000540c81f58e595a383a435582" src="https://github.com/user-attachments/assets/10232449-5e52-44b3-9743-03a0e82f25c2" />
 

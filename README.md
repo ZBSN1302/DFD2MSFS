@@ -1,6 +1,16 @@
 ﻿# DFDV2 → MSFS 2024 导航数据工具
-
-<img alt="GitHub Release" src="https://img.shields.io/github/v/release/ZBSN1302/DFD2MSFS?link=https%3A%2F%2Fgithub.com%2FZBSN1302%2FDFD2MSFS%2Freleases">
+<p align="center">
+  <a href="https://github.com/ZBSN1302/DFD2MSFS/releases"><img src="https://img.shields.io/github/v/release/ZBSN1302/DFD2MSFS?style=flat-square&amp;label=Release&amp;logo=github" alt="Release"></a>
+  <a href="https://github.com/ZBSN1302/DFD2MSFS/tags"><img src="https://img.shields.io/github/v/tag/ZBSN1302/DFD2MSFS?style=flat-square&amp;label=Tag&amp;logo=git" alt="Tag"></a>
+  <a href="https://github.com/ZBSN1302/DFD2MSFS/stargazers"><img src="https://img.shields.io/github/stars/ZBSN1302/DFD2MSFS?style=flat-square&amp;label=Stars&amp;logo=github" alt="Stars"></a>
+  <a href="https://github.com/ZBSN1302/DFD2MSFS/forks"><img src="https://img.shields.io/github/forks/ZBSN1302/DFD2MSFS?style=flat-square&amp;label=Forks&amp;logo=github" alt="Forks"></a>
+  <a href="https://github.com/ZBSN1302/DFD2MSFS/blob/DFD2MSFS_main/LICENSE"><img src="https://img.shields.io/github/license/ZBSN1302/DFD2MSFS?style=flat-square&amp;label=License&amp;logo=opensourceinitiative" alt="License"></a>
+  <a href="https://github.com/ZBSN1302/DFD2MSFS"><img src="https://img.shields.io/github/languages/top/ZBSN1302/DFD2MSFS?style=flat-square&amp;label=JavaScript&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"></a>
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&amp;logo=powershell&amp;logoColor=white" alt="PowerShell">
+  <br>
+  <img src="https://img.shields.io/badge/AI%20Agent-DeepSeek%20Harness-4D6BFE?style=flat-square&amp;logo=deepseek&amp;logoColor=white" alt="AI Agent: DeepSeek Harness">
+  <img src="https://img.shields.io/badge/AI%20Agent-Codex-412991?style=flat-square&amp;logo=gnubash&amp;logoColor=white" alt="AI Agent: Codex">
+</p>
 
 <img width="1086" height="1448" alt="file_00000000540c81f58e595a383a435582" src="https://github.com/user-attachments/assets/10232449-5e52-44b3-9743-03a0e82f25c2" />
 

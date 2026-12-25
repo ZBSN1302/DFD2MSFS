@@ -4,7 +4,6 @@
   <a href="https://github.com/ZBSN1302/DFD2MSFS/tags"><img src="https://img.shields.io/github/v/tag/ZBSN1302/DFD2MSFS?style=flat-square&amp;label=Tag&amp;logo=git" alt="Tag"></a>
   <a href="https://github.com/ZBSN1302/DFD2MSFS/stargazers"><img src="https://img.shields.io/github/stars/ZBSN1302/DFD2MSFS?style=flat-square&amp;label=Stars&amp;logo=github" alt="Stars"></a>
   <a href="https://github.com/ZBSN1302/DFD2MSFS/forks"><img src="https://img.shields.io/github/forks/ZBSN1302/DFD2MSFS?style=flat-square&amp;label=Forks&amp;logo=github" alt="Forks"></a>
-  <a href="https://github.com/ZBSN1302/DFD2MSFS/blob/DFD2MSFS_main/LICENSE"><img src="https://img.shields.io/github/license/ZBSN1302/DFD2MSFS?style=flat-square&amp;label=License&amp;logo=opensourceinitiative" alt="License"></a>
   <a href="https://github.com/ZBSN1302/DFD2MSFS"><img src="https://img.shields.io/github/languages/top/ZBSN1302/DFD2MSFS?style=flat-square&amp;label=JavaScript&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"></a>
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&amp;logo=powershell&amp;logoColor=white" alt="PowerShell">
   <br>

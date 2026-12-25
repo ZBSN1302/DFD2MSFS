@@ -1,21 +1,155 @@
-MIT License
+NC-RSL-1.0
+Non-Commercial Reciprocal Source License
 
-Copyright (c) 2026 ZBSN_1302 & Mervin66.
+Copyright (c) [2026] [ZBSN_1302 & Mervin66.]
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Definitions
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+"Software" means the original software, source code,
+object code, documentation, and associated materials
+provided under this License.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+"Copyright Holder" means the person or organization
+holding the copyright to the Software.
+
+"Derivative Work" means any modified version, adaptation,
+or work based upon the Software.
+
+"Commercial Use" means any use primarily intended for
+or directed toward commercial advantage, monetary
+compensation, or business operations.
+
+"Network Service" means a service or application that
+makes the Software or a Derivative Work available to
+users through a computer network, including the Internet.
+
+"Corresponding Source" means the complete preferred
+form of the source code required to modify, build,
+install, and run the covered Software or Derivative Work,
+including its modifications and necessary build scripts.
+
+2. Grant of Rights
+
+Subject to the terms of this License, permission is
+hereby granted, free of charge, to any person obtaining
+a copy of the Software, to:
+
+- Use the Software for Non-Commercial purposes.
+- Copy and redistribute the Software.
+- Modify, adapt, and create Derivative Works.
+- Distribute modified versions in source or binary form.
+- Create and distribute closed-source Derivative Works,
+  subject to the Network Service requirements in Section 4.
+
+All rights not expressly granted are reserved by
+the Copyright Holder.
+
+3. Non-Commercial Restriction
+
+The Software and Derivative Works may not be used for
+Commercial Use without prior written permission from
+the Copyright Holder.
+
+Commercial Use includes, but is not limited to:
+
+- Selling the Software or Derivative Works.
+- Incorporating the Software into commercial products
+  or paid services.
+- Using the Software to provide paid services.
+- Using the Software primarily to generate revenue
+  or obtain commercial advantage.
+- Distributing the Software as part of a commercial
+  offering.
+
+Any Commercial Use requires a separate written
+commercial license from the Copyright Holder.
+
+4. Network Service Source Disclosure
+
+If you modify the Software and make that modified
+version available to users as a Network Service,
+you must:
+
+- Provide all users interacting with the Network
+  Service with a clear and accessible way to obtain
+  the Corresponding Source of the modified version.
+- Make the Corresponding Source available at no charge.
+- Include all modifications made to the Software.
+- Include the applicable license text and copyright
+  notices.
+- Keep the source offer available for as long as
+  the modified Network Service is provided.
+
+The Corresponding Source requirement applies to the
+Software and its Derivative Works covered by this
+License. It does not automatically extend to unrelated
+software, independent infrastructure, or third-party
+services.
+
+This section applies regardless of whether the
+Network Service is operated for commercial or
+Non-Commercial purposes.
+
+5. Redistribution
+
+Redistribution of the Software or Derivative Works
+is permitted for Non-Commercial purposes, provided
+that:
+
+- A copy of this License accompanies the distribution.
+- Existing copyright notices are preserved.
+- Recipients are informed of the applicable restrictions.
+- No recipient is granted rights that exceed those
+  granted by this License.
+
+Closed-source distribution of Derivative Works is
+permitted for Non-Commercial purposes, subject to
+Section 4 where applicable.
+
+6. Commercial Licensing
+
+The Copyright Holder reserves the exclusive right
+to authorize Commercial Use of the Software.
+
+Commercial licenses may be granted separately and
+may contain different terms, conditions, and fees.
+
+Nothing in this License obligates the Copyright Holder
+to grant a commercial license.
+
+7. Termination
+
+Any violation of this License automatically terminates
+the permissions granted under it.
+
+Upon termination, the violating party must cease
+all activities that are not otherwise authorized
+by applicable law or a separate written agreement.
+
+8. Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY
+OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+9. General
+
+This License does not transfer ownership of the
+Software or any intellectual property rights.
+
+The Copyright Holder retains all copyrights and
+other applicable intellectual property rights.
+
+If any provision of this License is held invalid
+or unenforceable, the remaining provisions shall
+remain in effect to the maximum extent permitted
+by applicable law.
+
+END OF LICENSE
